@@ -1,0 +1,38 @@
+---
+description: The Hazelnut shooter, the Pinecone and the tail whip.
+---
+
+import Sprite from '@site/src/components/Sprite';
+import {HAZEL_ATTACK} from '@site/src/sprites';
+
+# Weapons
+
+Hazel carries one of two weapons, and always has the tail. Press Z in the menus to choose the weapon before you start a level.
+
+## Hazelnut shooter
+
+<div className="weapon-icon">
+
+![Hazelnut icon](/img/ui/hazelnut.png)
+
+</div>
+
+Carries more ammo, fires more often and its shots fly faster. Each shot does less damage.
+
+## Pinecone
+
+<div className="weapon-icon">
+
+![Pinecone icon](/img/ui/pinecone.png)
+
+</div>
+
+Carries less ammo, fires less often and its shots fly slower. Each shot is bigger and does more damage.
+
+## Tail whip
+
+<div className="sprites">
+  <Sprite {...HAZEL_ATTACK} alt="Hazel whipping with the tail" />
+</div>
+
+Hits the enemies right in front of Hazel and never runs out. It is also **the only way to get ammo back**: every enemy it hits refills some of it.

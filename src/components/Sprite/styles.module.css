@@ -1,0 +1,19 @@
+.sprite {
+  display: inline-block;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  animation-name: play;
+  animation-iteration-count: infinite;
+}
+
+@keyframes play {
+  to {
+    background-position-x: var(--strip-end);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sprite {
+    animation: none;
+  }
+}

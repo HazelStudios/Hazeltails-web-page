@@ -1,0 +1,52 @@
+---
+description: Hazel, the Stalker and the Shooter.
+---
+
+import Sprite from '@site/src/components/Sprite';
+import {
+  HAZEL_ATTACK,
+  HAZEL_IDLE,
+  HAZEL_WALK,
+  SHOOTER_ATTACK,
+  SHOOTER_IDLE,
+  STALKER_ATTACK,
+  STALKER_IDLE,
+  STALKER_RUN,
+} from '@site/src/sprites';
+
+# Characters
+
+## Hazel
+
+<div className="sprites">
+  <Sprite {...HAZEL_IDLE} alt="Hazel standing" />
+  <Sprite {...HAZEL_WALK} alt="Hazel running" />
+  <Sprite {...HAZEL_ATTACK} alt="Hazel whipping with the tail" />
+</div>
+
+A squirrel who is smug, proud and not at all shy about it.
+
+Hazel jumps, shoots, and uses that big tail as a whip.
+
+## Stalker
+
+<div className="sprites">
+  <Sprite {...STALKER_IDLE} alt="Stalker standing" />
+  <Sprite {...STALKER_RUN} alt="Stalker running" />
+  <Sprite {...STALKER_ATTACK} alt="Stalker attacking with a branch" />
+</div>
+
+A mysterious creature covered in leaves. All you can see are its legs and its yellow eyes.
+
+It wanders around, until it sees Hazel. Then it gives chase.
+
+## Shooter
+
+<div className="sprites">
+  <Sprite {...SHOOTER_IDLE} alt="Shooter standing" />
+  <Sprite {...SHOOTER_ATTACK} alt="Shooter firing its cannon" />
+</div>
+
+A dry, angry tree trunk with a single eye and a cannon for an arm.
+
+It never moves and never turns around. When Hazel steps in front of it, it fires pinecones. Its back is the safe side.

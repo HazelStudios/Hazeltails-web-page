@@ -1,0 +1,110 @@
+/* The background is 480x270, only whole scales keep its pixels even */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 540px;
+  padding: 2rem 1rem 11rem;
+  text-align: center;
+  background-color: var(--game-dark);
+  background-position: left -90px bottom;
+  background-repeat: no-repeat;
+  background-size: 960px 540px;
+  image-rendering: pixelated;
+  border-bottom: 2px solid var(--game-line);
+}
+
+@media (min-width: 700px) {
+  .hero {
+    min-height: min(810px, calc(100vh - var(--ifm-navbar-height)));
+    background-position: center bottom;
+    background-size: 1440px 810px;
+  }
+}
+
+@media (min-width: 1441px) {
+  .hero {
+    background-size: 1920px 1080px;
+  }
+}
+
+@media (min-width: 1921px) {
+  .hero {
+    background-size: 2880px 1620px;
+  }
+}
+
+.title {
+  margin-bottom: 1.5rem;
+  font-size: 32px;
+  text-shadow: 4px 4px 0 var(--game-dark);
+}
+
+@media (min-width: 700px) {
+  .title {
+    font-size: 64px;
+  }
+}
+
+.tagline,
+.note {
+  text-shadow: 1px 1px 0 var(--game-dark), 0 0 6px var(--game-dark);
+}
+
+.tagline {
+  max-width: 32rem;
+  font-size: 1.25rem;
+}
+
+.note {
+  margin: 1rem 0 0;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.main {
+  padding-block: 3rem;
+}
+
+.main section + section {
+  margin-top: 4rem;
+}
+
+.main h2 {
+  margin-bottom: 1.5rem;
+  font-size: 24px;
+}
+
+.screenshots,
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: 2rem;
+}
+
+.screenshots figure {
+  margin: 0;
+}
+
+.screenshots img {
+  display: block;
+  height: auto;
+  border: 2px solid var(--game-line);
+}
+
+.screenshots figcaption {
+  margin-top: 0.5rem;
+}
+
+.characters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 2rem;
+  align-items: end;
+}

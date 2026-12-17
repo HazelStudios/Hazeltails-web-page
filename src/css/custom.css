@@ -1,0 +1,135 @@
+@font-face {
+  font-family: 'Press Start 2P';
+  src: url('/fonts/PressStart2P-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* Colors of the game, ui/settings.py */
+:root,
+[data-theme='dark'] {
+  --game-dark: #181425;
+  --game-text: #ead4aa;
+  --game-title: #feae34;
+  --game-line: #b86f50;
+
+  --ifm-color-primary: #feae34;
+  --ifm-color-primary-dark: #fea216;
+  --ifm-color-primary-darker: #fe9c07;
+  --ifm-color-primary-darkest: #d88101;
+  --ifm-color-primary-light: #feba52;
+  --ifm-color-primary-lighter: #fec061;
+  --ifm-color-primary-lightest: #fed28f;
+  --ifm-color-success: #3e8948;
+  --ifm-color-danger: #e43b44;
+
+  --ifm-background-color: var(--game-dark);
+  --ifm-background-surface-color: var(--game-dark);
+  --ifm-navbar-background-color: var(--game-dark);
+  --ifm-font-color-base: var(--game-text);
+  --ifm-navbar-link-color: var(--game-text);
+  --ifm-heading-color: var(--game-title);
+  --ifm-heading-font-family: 'Press Start 2P', monospace;
+  --ifm-heading-font-weight: 400;
+  --ifm-heading-line-height: 1.5;
+  --ifm-toc-border-color: var(--game-line);
+  --ifm-table-border-color: var(--game-line);
+  --ifm-hr-background-color: var(--game-line);
+  --ifm-global-radius: 0;
+  --ifm-button-border-radius: 0;
+  --ifm-button-font-weight: 400;
+
+  /* The font is drawn on a grid of 8, use only multiples of it */
+  --ifm-h1-font-size: 24px;
+  --ifm-h2-font-size: 16px;
+  --ifm-h3-font-size: 16px;
+}
+
+.markdown {
+  --ifm-h1-vertical-rhythm-top: 1.5;
+  --ifm-h2-vertical-rhythm-top: 2;
+}
+
+.markdown h1:first-child {
+  --ifm-h1-font-size: 24px;
+}
+
+.markdown > h2 {
+  --ifm-h2-font-size: 16px;
+}
+
+/* Only the links inside the text are underlined */
+.markdown,
+.container > section,
+.page {
+  --ifm-link-decoration: underline;
+}
+
+.navbar {
+  border-bottom: 2px solid var(--game-line);
+  box-shadow: none;
+}
+
+.navbar__title {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--game-title);
+}
+
+.navbar__logo img {
+  image-rendering: pixelated;
+}
+
+.footer {
+  --ifm-footer-background-color: var(--game-dark);
+  --ifm-footer-color: var(--game-text);
+  --ifm-footer-link-color: var(--game-text);
+  border-top: 2px solid var(--game-line);
+}
+
+.button {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 16px;
+  line-height: 1.5;
+  white-space: normal;
+  text-decoration: none;
+}
+
+.button--primary,
+.button--primary:hover {
+  color: var(--game-dark);
+}
+
+.button--secondary,
+.button--secondary:hover {
+  color: var(--game-text);
+  background-color: var(--game-dark);
+  border-color: var(--game-line);
+}
+
+.button--secondary:hover {
+  color: var(--game-title);
+}
+
+.sprites {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.page {
+  max-width: 48rem;
+  padding-block: 3rem;
+}
+
+.page h2 {
+  margin-top: 2.5rem;
+}
+
+/* 4 times the 16x16 icons */
+.weapon-icon img {
+  width: 64px;
+  image-rendering: pixelated;
+}
