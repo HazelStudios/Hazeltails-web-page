@@ -1,0 +1,31 @@
+/* One row for each system, the buttons take the width of the longest one */
+.downloads {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 1rem 1.5rem;
+  align-items: center;
+  margin-bottom: var(--ifm-leading);
+}
+
+.downloads p {
+  margin: 0;
+}
+
+@media (max-width: 699px) {
+  .downloads {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .downloads :global(.button) {
+    padding-inline: 0.5rem;
+  }
+
+  .downloads p + :global(.button) {
+    margin-top: 1rem;
+  }
+}
+
+.problem {
+  --ifm-heading-color: var(--game-text);
+}

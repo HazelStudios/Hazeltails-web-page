@@ -4,7 +4,6 @@ import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Heading from '@theme/Heading';
 import Layout from '@theme/Layout';
-import DownloadButton from '@site/src/components/DownloadButton';
 import Sprite, {type SpriteStrip} from '@site/src/components/Sprite';
 import {GAME_REPO_URL} from '@site/src/links';
 import {HAZEL_IDLE, SHOOTER_IDLE, STALKER_IDLE} from '@site/src/sprites';
@@ -51,12 +50,14 @@ function Hero(): ReactNode {
       </Heading>
       <p className={styles.tagline}>{siteConfig.tagline}</p>
       <div className={styles.buttons}>
-        <DownloadButton />
+        <Link className="button button--primary button--lg" to="/download">
+          Download
+        </Link>
         <Link className="button button--secondary button--lg" href={GAME_REPO_URL}>
           GitHub
         </Link>
       </div>
-      <p className={styles.note}>Free to download and play</p>
+      <p className={styles.note}>Free to download and play on Windows, Linux and macOS</p>
     </header>
   );
 }
