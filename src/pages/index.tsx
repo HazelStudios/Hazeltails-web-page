@@ -14,9 +14,10 @@ const SCREENSHOTS = [
   {name: 'level_1', caption: 'Level 1'},
   {name: 'level_2', caption: 'Level 2'},
   {name: 'level_3', caption: 'Level 3'},
+  {name: 'multiplayer', caption: 'Multiplayer'},
 ];
 
-const FEATURES = [
+const FEATURES: {title: string; text: string; link?: {label: string; to: string}}[] = [
   {
     title: 'Enemies that hunt you',
     text: 'They only attack what they can see. The Stalker finds its own path across the platforms and investigates where a shot came from.',
@@ -28,6 +29,11 @@ const FEATURES = [
   {
     title: 'Three levels',
     text: 'From the hills at sunset, through the night, to an abandoned mine. Defeat the guards to open the way to the chestnuts.',
+  },
+  {
+    title: 'Play with a friend',
+    text: 'Go through the levels together, each on your own computer. Share the room code to play on the same network. Over the internet, the host also has to open a port.',
+    link: {label: 'How to play multiplayer', to: '/guide/multiplayer'},
   },
   {
     title: 'Original pixel art style',
@@ -84,10 +90,11 @@ function Features(): ReactNode {
     <section>
       <Heading as="h2">Features</Heading>
       <div className={styles.features}>
-        {FEATURES.map(({title, text}) => (
+        {FEATURES.map(({title, text, link}) => (
           <div key={title}>
             <Heading as="h3">{title}</Heading>
             <p>{text}</p>
+            {link && <Link to={link.to}>{link.label}</Link>}
           </div>
         ))}
       </div>

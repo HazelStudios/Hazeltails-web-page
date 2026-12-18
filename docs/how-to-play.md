@@ -29,6 +29,8 @@ In the menus:
 
 Press Enter while the menu of a level is open to leave to the main menu.
 
+In Settings you can change the volume of the music and the sounds, and the keys to jump, shoot and whip. They go back to the defaults when you close the game.
+
 ## Health
 
 The red bar is Hazel's health. You lose health when an enemy hits you or touches you, and when you fall off the level. A fall also takes you back to the start of the level, but the enemies you defeated stay defeated.
